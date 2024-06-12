@@ -1,1 +1,0 @@
-nie pokazuj mi pan tego **, bo ja żem to już widział
